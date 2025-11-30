@@ -47,8 +47,8 @@ export default function FAQVaricella() {
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>No. ACIP recommends giving a dose of MMR to infants age 6 through 11 months before international travel, but not varicella vaccine. Varicella vaccine is neither approved nor recommended for children younger than age 12 months in any situation.</p>
 
               <h3 style={{textAlign:'left', fontSize:'1.15rem', fontWeight:700, color:'#40606D', direction: 'ltr'}}>Can varicella vaccine be used as postexposure prophylaxis for a 9-month-old who was exposed to herpes zoster?</h3>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>Varicella vaccine is neither approved nor recommended for children younger than age 12 months. Assuming that the child is not immunocompromised, varicella zoster immune globulin (VariZIG) is also not recommended.</p>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>ACIP does not have a recommendation for acyclovir for varicella postexposure prophylaxis. The American Academy of Pediatrics provide some guidance on this issue in the current edition of the Red Book.</p>
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>Varicella vaccine is neither approved nor recommended for children younger than age 12 months. Assuming that the child is not immunocompromised, varicella zoster immune globulin (VariZIG) is also not recommended.<br />
+              ACIP does not have a recommendation for acyclovir for varicella postexposure prophylaxis. The American Academy of Pediatrics provide some guidance on this issue in the current edition of the Red Book.</p>
 
               <h3 style={{textAlign:'left', fontSize:'1.15rem', fontWeight:700, color:'#40606D', direction: 'ltr'}}>I have a patient who is 52 years old and is immigrating to the U.S. She received a dose of recombinant zoster vaccine (Shingrix) at age 50. The immigration requirements state she should receive 2 doses of varicella vaccine. Does she need additional varicella vaccine?</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>Recombinant zoster vaccine (RZV, Shingrix, GSK) does not count as the first of two doses of varicella vaccine. Shingrix is not licensed and has not been evaluated for the prevention of primary varicella infection (i.e., chickenpox). To meet the immigration requirements, you should give a dose of varicella vaccine now and a second dose at least 4 weeks later. The varicella vaccine doses will not be harmful and will allow your patient to meet the regulatory requirement.</p>
@@ -101,20 +101,16 @@ export default function FAQVaricella() {
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>No. Documented receipt of 2 doses of varicella vaccine supersedes results of subsequent serologic testing. Most commercially available tests for varicella antibody are not sensitive enough to detect vaccine-induced antibody, which is why CDC does not recommend post-vaccination testing</p>
 
               <h3 style={{textAlign:'left', fontSize:'1.15rem', fontWeight:700, color:'#40606D', direction: 'ltr'}}>What are the contraindications and precautions to varicella vaccine?</h3>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}><strong>Contraindications:</strong></p>
-              <ul style={{marginLeft: '1.5rem', marginBottom: '1rem'}}>
-                <li>History of a serious allergic reaction (e.g., anaphylaxis) after a previous dose of varicella vaccine or to a varicella vaccine component. For information on vaccine components, refer to the manufacturer's package insert (www.immunize.org/fda).</li>
-                <li>Pregnancy</li>
-                <li>Severe immunodeficiency (e.g., from hematologic and solid tumors, receipt of chemotherapy, congenital immunodeficiency, long-term immunosuppressive therapy [e.g., two weeks or more of daily receipt of 20 mg or more, or 2 mg/kg body weight or more, of prednisone or equivalent] or patients with HIV infection who are severely immunocompromised [a child age 1 through 5 years with CD4+ T-lymphocyte percentage less than 15% or a person age 6 years or older with a CD4+ T-lymphocyte count less than 200 cells per microliter])</li>
-                <li>Family history of congenital or hereditary immunodeficiency in first-degree relatives (e.g., parents, siblings) unless the immune competence of the potential vaccine recipient has been clinically substantiated or verified by a laboratory</li>
-              </ul>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}><strong>Precautions:</strong></p>
-              <ul style={{marginLeft: '1.5rem', marginBottom: '1rem'}}>
-                <li>Recent receipt (within the previous 11 months) of antibody-containing blood product (specific interval depends on product)</li>
-                <li>Moderate or severe acute illness with or without fever (defer until recovery)</li>
-                <li>Use of aspirin or aspirin-containing products</li>
-                <li>Receipt of specific antiviral drugs (acyclovir, famciclovir, or valacyclovir) 24 hours before vaccination (avoid use of these antiviral drugs for 14 days after vaccination)</li>
-              </ul>
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}><strong>Contraindications:</strong><br />
+              History of a serious allergic reaction (e.g., anaphylaxis) after a previous dose of varicella vaccine or to a varicella vaccine component. For information on vaccine components, refer to the manufacturer's package insert (www.immunize.org/fda).<br />
+              Pregnancy<br />
+              Severe immunodeficiency (e.g., from hematologic and solid tumors, receipt of chemotherapy, congenital immunodeficiency, long-term immunosuppressive therapy [e.g., two weeks or more of daily receipt of 20 mg or more, or 2 mg/kg body weight or more, of prednisone or equivalent] or patients with HIV infection who are severely immunocompromised [a child age 1 through 5 years with CD4+ T-lymphocyte percentage less than 15% or a person age 6 years or older with a CD4+ T-lymphocyte count less than 200 cells per microliter])<br />
+              Family history of congenital or hereditary immunodeficiency in first-degree relatives (e.g., parents, siblings) unless the immune competence of the potential vaccine recipient has been clinically substantiated or verified by a laboratory<br />
+              <strong>Precautions:</strong><br />
+              Recent receipt (within the previous 11 months) of antibody-containing blood product (specific interval depends on product)<br />
+              Moderate or severe acute illness with or without fever (defer until recovery)<br />
+              Use of aspirin or aspirin-containing products<br />
+              Receipt of specific antiviral drugs (acyclovir, famciclovir, or valacyclovir) 24 hours before vaccination (avoid use of these antiviral drugs for 14 days after vaccination)</p>
 
               <h3 style={{textAlign:'left', fontSize:'1.15rem', fontWeight:700, color:'#40606D', direction: 'ltr'}}>What are the recommendations for the use of varicella vaccine in children with HIV or other immunodeficiencies?</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>The CDC "General Best Practice Guidelines for Immunization" section on altered immunocompetence recommends varicella vaccination of children with humoral (but not cellular) immunodeficiencies. In addition, single-antigen varicella vaccine should be considered for HIV-infected children age 1 through 5 years with CD4+ T-lymphocyte percentages greater than or equal to 15% for at least 6 months or for children age 6 years and older with CD4+ T-lymphocytes count greater than or equal to 200 cells per microliter for at least 6 months. Eligible children should receive 2 doses of varicella vaccine with a 3-month interval between doses.</p>

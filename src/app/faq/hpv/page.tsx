@@ -36,7 +36,7 @@ export default function FAQHPV() {
           <div className="card-corner card-corner-br"></div>
           <div className="about-bilingual">
             <div className="about-lang" style={{alignItems:'flex-start'}}>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'center'}}><strong>N.B.</strong> In Egypt, 4vHPV insert states that: 2-dose HPV vaccine schedule for adolescents who start the vaccination series before the 14th birthday.</p>
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'center'}}><strong>N.B. In Egypt, 4vHPV insert states that: 2-dose HPV vaccine schedule for adolescents who start the vaccination series before the 14th birthday.</strong></p>
 
               <h3 style={{textAlign:'left', fontSize:'1.15rem', fontWeight:700, color:'#40606D', direction: 'ltr'}}>How common is human papillomavirus (HPV) infection?</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>HPV is the most common sexually transmitted infection in the United States. HPV is so common that nearly all sexually active men and women contract the virus at some point in their lives. In the United States, more than 42 million people are infected with the types of HPV known to cause disease, and an estimated 13 million new HPV infections occur every year among people age 15 through 59 years. Approximately half of new infections occur among people age 15 through 24 years. The first HPV infection typically occurs within a few months to years of becoming sexually active.</p>

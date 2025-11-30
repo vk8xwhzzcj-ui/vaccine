@@ -48,7 +48,7 @@ export default function Header() {
         { href: '/vaccinations', label: 'التطعيمات' },
         { href: '/important-info', label: 'معلومات تهمك' },
         { href: '/whats-new', label: 'ما الجديد' },
-        { href: '/faq', label: 'أسئلة شائعة' },
+        { href: '/non-hcp/common-questions', label: 'أسئلة شائعة' },
       ]
     },
     { 

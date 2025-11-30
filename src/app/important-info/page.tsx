@@ -127,7 +127,7 @@ export default function ImportantInfo() {
                 <div className="feature-item">
                   <span className="feature-emoji">💉</span>
                   <p>
-                    عادي ناخد كذا تطعيم في نفس اليوم، هناخدهم بفاصل ٢،٥ سم بين كل حقنة والتانية.
+                    لو هناخد كذا تطعيم في نفس اليوم، هناخدهم بفاصل ٢،٥ سم بين كل حقنة والتانية.
                   </p>
                 </div>
 
@@ -289,7 +289,7 @@ export default function ImportantInfo() {
                 <div className="feature-item">
                   <span className="feature-emoji">💉</span>
                   <p>
-                    It's normal to take multiple vaccines on the same day, we take them with a 2.5 cm gap between each injection and the next.
+                    If we take multiple vaccines on the same day, we take them with a 2.5 cm gap between each injection and the next.
                   </p>
                 </div>
 

@@ -37,17 +37,17 @@ export default function HCPVaccineAdministration() {
                 Vaccine administration
               </h2>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Oral Route</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', width: '100%', alignSelf: 'center'}}>Oral Route</h3>
               <p className="about-lang-intro" style={{textAlign: 'left', direction: 'ltr'}}>
                 Rotavirus, adenovirus, cholera vaccine, and oral typhoid vaccines are the only vaccines administered orally. Oral typhoid capsules should be administered as directed by the manufacturer. The capsules should not be opened or mixed with any other substance. Rotavirus vaccines are licensed for infants. There are 2 brands of rotavirus vaccine, and they have different types of applicators. Providers should consult package inserts for details.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Intranasal Route</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', width: '100%', alignSelf: 'center'}}>Intranasal Route</h3>
               <p className="about-lang-intro" style={{textAlign: 'left', direction: 'ltr'}}>
                 Live attenuated influenza vaccine is approved for healthy nonpregnant persons aged 2-49 years and is the only vaccine administered by the intranasal route. The administration device is a nasal sprayer with a dose-divider clip that allows introduction of one 0.1-mL spray into each naris. The tip should be inserted slightly into the naris before administration. Even if the person coughs or sneezes immediately after administration or the dose is expelled any other way, the vaccine dose need not be repeated.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Injectable Route</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', width: '100%', alignSelf: 'center'}}>Injectable Route</h3>
               <p className="about-lang-intro" style={{textAlign: 'left', direction: 'ltr'}}>
                 Routes of administration are recommended by the manufacturer for each immunobiologic. With the exceptions of bacille Calmette-Guérin (BCG) vaccine and smallpox vaccine [ACAM2000] (both administered by the percutaneous route), injectable vaccines are administered by the intramuscular or subcutaneous route. The smallpox/monkeypox vaccine (Jynneos) is primarily administered by the subcutaneous route but in some circumstances is administered by the intradermal route. Deviation from the recommended route of administration might reduce vaccine efficacy or increase the risk for local adverse reactions.
               </p>

@@ -46,33 +46,33 @@ export default function HCPVaccineRelease() {
                 />
               </div>
               
-              <p className="about-lang-intro">
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 Most vaccines have been in use for decades, with millions of people receiving them safely every year. As with all medicines, every vaccine must go through extensive and rigorous testing to ensure it is safe before it can be introduced in a country's vaccine program.
               </p>
-              <p className="about-lang-intro">
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 Each vaccine under development must first undergo screenings and evaluations to determine which antigen should be used to invoke an immune response. This preclinical phase is done without testing on humans. An experimental vaccine is first tested in animals to evaluate its safety and potential to prevent disease. If the vaccine triggers an immune response, it is then tested in human clinical trials in three phases.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Phase 1</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left', direction: 'ltr'}}>Phase 1</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 The vaccine is given to a small number of volunteers to assess its safety, confirm it generates an immune response, and determine the right dosage. Generally in this phase vaccines are tested in young, healthy adult volunteers.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Phase 2</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left', direction: 'ltr'}}>Phase 2</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 The vaccine is then given to several hundred volunteers to further assess its safety and ability to generate an immune response. Participants in this phase have the same characteristics (such as age, sex) as the people for whom the vaccine is intended. There are usually multiple trials in this phase to evaluate various age groups and different formulations of the vaccine. A group that did not get the vaccine is usually included in phase as a comparator group to determine whether the changes in the vaccinated group are attributed to the vaccine, or have happened by chance.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>Phase 3</h3>
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left', direction: 'ltr'}}>Phase 3</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 The vaccine is next given thousands of volunteers – and compared to a similar group of people who didn't get the vaccine, but received a comparator product – to determine if the vaccine is effective against the disease it is designed to protect against and to study its safety in a much larger group of people. Most of the time phase three trials are conducted across multiple countries and multiple sites within a country to assure the findings of the vaccine performance apply to many different populations. During phase two and phase three trials, the volunteers and the scientists conducting the study are shielded from knowing which volunteers had received the vaccine being tested or the comparator product. This is called "blinding" and is necessary to assure that neither the volunteers nor the scientists are influenced in their assessment of safety or effectiveness by knowing who got which product. After the trial is over and all the results are finalized, the volunteers and the trial scientists are informed who received the vaccine and who received the comparator. When the results of all these clinical trials are available, a series of steps is required, including reviews of efficacy and safety for regulatory and public health policy approvals. Officials in each country closely review the study data and decide whether to authorize the vaccine for use. A vaccine must be proven to be safe and effective across a broad population before it will be approved and introduced into a national immunization programme. The bar for vaccine safety and efficacy is extremely high, recognizing that vaccines are given to people who are otherwise healthy and specifically free from the illness. Further monitoring takes place in an ongoing way after the vaccine is introduced. There are systems to monitor the safety and effectiveness of all vaccines. This enables scientists to keep track of vaccine impact and safety even as they are used in a large number of people, over a long time frame. These data are used to adjust the policies for vaccine use to optimize their impact, and they also allow the vaccine to be safely tracked throughout its use. Once a vaccine is in use, it must be continuously monitored to make sure it continues to be safe.
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left'}}>How is a vaccine approved for production?</h3>
-              <p className="about-lang-intro">
+              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'left', direction: 'ltr'}}>How is a vaccine approved for production?</h3>
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 Once a vaccine has reached pre-approval stage following clinical trials, it is assessed by the relevant regulatory body for compliance with quality, safety and efficacy criteria. Following regulatory approval, manufacturers can submit a vaccine to WHO for prequalification (PQ), an assessment process that ensures quality, safety and efficacy and helps the UN and other international procurement organizations determine the programmatic suitability of a vaccine.
               </p>
-              <p className="about-lang-intro">
+              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 During global health emergencies, the WHO Emergency Use Listing Procedure (EUL) may be used to allow emergency use of the vaccine. The EUL exists because, in a pandemic situation, products that could benefit the lives of people all over the world may be prevented from coming to market with sufficient speed. The EUL is a fast-tracked but rigorous process, designed to bring impactful products to all those in need, as quickly as possible, on a time-limited basis and based on a risk-versus-benefit evaluation. The WHO PQ/EUL recommendation may be used by UN agencies such as UNICEF and the Pan American Health Organization Revolving Fund for procurement decisions in low- and middle-income countries. Gavi also relies on WHO EUL/PQ to specify which vaccines its funds may be used to purchase.
               </p>
               

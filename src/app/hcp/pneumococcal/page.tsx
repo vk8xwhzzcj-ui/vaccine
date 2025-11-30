@@ -89,7 +89,7 @@ export default function HCPPneumococcal() {
                 In U.S. surveillance (ABCs; Alaska; Navajo Nation), some western adult populations have ≥30% IPD due to serotype <strong>4</strong>. Serotype 4 is included in PCV13/15/20 and PPSV23, but absent from adult <strong>PCV21 (Capvaxive)</strong>. ACIP schedules for at‑risk adults in these areas maintain serotype‑4 coverage (e.g., PCV20 alone or PCV15 followed by PPSV23).
               </p>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', direction: 'ltr', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', direction: 'ltr', width: '100%', alignSelf: 'center'}}>
                 Community‑Acquired Pneumonia in Egypt: Epidemiology and Practice
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>

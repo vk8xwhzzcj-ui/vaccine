@@ -28,7 +28,6 @@ export default function Gallery() {
   const mediaFiles = [
     '0620 (1).mov',
     '0622.mov',
-    '١.mp4',
     '299D9454-3354-423A-A71C-F16516C2627Esegment_video_2.mp4',
     'acefd4a3-5d24-4e58-b709-c22bbec61c1e.jpg',
     'All what you have to k.png',
@@ -144,24 +143,37 @@ export default function Gallery() {
                 
                 if (isVideo(file)) {
                   return (
-                    <div key={index} style={{
-                      position: 'relative',
-                      width: '100%',
-                      aspectRatio: '1',
-                      borderRadius: '8px',
-                      overflow: 'hidden',
-                      boxShadow: '0 4px 6px rgba(0, 0, 0, 0.1)',
-                      background: '#f5f5f5'
-                    }}>
+                    <div 
+                      key={index} 
+                      onClick={() => setSelectedImageIndex(index)}
+                      style={{
+                        position: 'relative',
+                        width: '100%',
+                        aspectRatio: '1',
+                        borderRadius: '8px',
+                        overflow: 'hidden',
+                        boxShadow: '0 4px 6px rgba(0, 0, 0, 0.1)',
+                        background: '#f5f5f5',
+                        cursor: 'pointer'
+                      }}
+                    >
                       <video
                         src={filePath}
                         controls
+                        onClick={(e) => e.stopPropagation()}
                         style={{
                           width: '100%',
                           height: '100%',
-                          objectFit: 'cover'
+                          objectFit: 'cover',
+                          transition: 'transform 0.3s ease'
                         }}
                         preload="metadata"
+                        onMouseEnter={(e) => {
+                          e.currentTarget.style.transform = 'scale(1.05)';
+                        }}
+                        onMouseLeave={(e) => {
+                          e.currentTarget.style.transform = 'scale(1)';
+                        }}
                       >
                         Your browser does not support the video tag.
                       </video>
@@ -271,6 +283,82 @@ export default function Gallery() {
                 objectFit: 'contain'
               }}
             />
+          </div>
+        </div>
+      )}
+
+      {/* Video Modal */}
+      {selectedImageIndex !== null && isVideo(mediaFiles[selectedImageIndex]) && (
+        <div
+          onClick={() => setSelectedImageIndex(null)}
+          style={{
+            position: 'fixed',
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            backgroundColor: 'rgba(0, 0, 0, 0.9)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            zIndex: 9999,
+            cursor: 'pointer',
+            padding: '2rem'
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              position: 'relative',
+              width: '100%',
+              height: '100%',
+              maxWidth: '100vw',
+              maxHeight: '100vh',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
+          >
+            <button
+              onClick={() => setSelectedImageIndex(null)}
+              style={{
+                position: 'absolute',
+                top: '20px',
+                right: '20px',
+                background: 'rgba(255, 255, 255, 0.9)',
+                border: 'none',
+                borderRadius: '50%',
+                width: '40px',
+                height: '40px',
+                fontSize: '28px',
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#333',
+                fontWeight: 'bold',
+                zIndex: 10000
+              }}
+              aria-label="Close"
+            >
+              ×
+            </button>
+            <video
+              src={`/posts/${encodeURIComponent(mediaFiles[selectedImageIndex])}`}
+              controls
+              autoPlay
+              style={{
+                width: '100%',
+                height: '100%',
+                maxWidth: '100vw',
+                maxHeight: '100vh',
+                objectFit: 'contain',
+                borderRadius: '8px',
+                boxShadow: '0 8px 32px rgba(0, 0, 0, 0.5)'
+              }}
+            >
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       )}

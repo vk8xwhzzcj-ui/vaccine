@@ -42,7 +42,7 @@ export default function HCPVaccinationBasics() {
               <p className="about-lang-intro">
                 Vaccination is not just about personal protection — it plays a key role in public health, contributing to the safety of entire populations. This section offers an easy-to-understand introduction to vaccines and answers key questions about their function, development, and use.
               </p>
-              <p className="about-lang-intro">
+              <p className="about-lang-intro" style={{fontWeight: 'bold', fontSize: '1.3rem'}}>
                 Explore the subtopics below to learn more:
               </p>
               <div style={{display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', marginTop: '1.5rem'}}>

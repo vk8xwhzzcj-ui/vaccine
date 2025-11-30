@@ -73,30 +73,10 @@ export default function Meningitis() {
 
                 <div className="feature-item">
                   <p>
-                    <strong>٣- حمى شوكية رباعي مقترن:</strong> اللي بيقي من الأربع فصايل ACWY، وهنا الطفل مش هيحتاج ياخد تنشيطية كل شوية، يعني لو اتطعم مقترن مش هيحتاج ياخد مع تطعيم المدرسة أول كل مرحلة.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>المقترن ده فيه منه تلات أنواع في مصر:</strong>
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>النوع الأول:</strong> بيتاخد من سن ستة أسابيع فيما فوق، وجرعاته كالتالي: من ستة أسابيع لحد ستة شهور: جرعتين بينهم شهرين، ومنشطة في السنة التانية من العمر. ومن ستة شهور لسنة: جرعة، وجرعة منشطة في السنة التانية من العمر. بعد سن سنة: جرعة واحدة، وجرعة منشطة عند الحاجة.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>النوع التاني:</strong> بيتاخد من سن ٩ شهور ل ٥٥ سنة، وجرعاته بتكون كالتالي: جرعتين بينهم تلاتة شهور لو اتاخد من سن ٩ شهور ل٢٣ شهر. أو جرعة واحدة من بعد سن السنتين، ومنشطة عند الجامعة أو عند اللزوم.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
+                    <strong>٣- حمى شوكية رباعي مقترن:</strong> اللي بيقي من الأربع فصايل ACWY، وهنا الطفل مش هيحتاج ياخد تنشيطية كل شوية، يعني لو اتطعم مقترن مش هيحتاج ياخد مع تطعيم المدرسة أول كل مرحلة.<br />
+                    <strong>المقترن ده فيه منه تلات أنواع في مصر:</strong><br />
+                    <strong>النوع الأول:</strong> بيتاخد من سن ستة أسابيع فيما فوق، وجرعاته كالتالي: من ستة أسابيع لحد ستة شهور: جرعتين بينهم شهرين، ومنشطة في السنة التانية من العمر. ومن ستة شهور لسنة: جرعة، وجرعة منشطة في السنة التانية من العمر. بعد سن سنة: جرعة واحدة، وجرعة منشطة عند الحاجة.<br />
+                    <strong>النوع التاني:</strong> بيتاخد من سن ٩ شهور ل ٥٥ سنة، وجرعاته بتكون كالتالي: جرعتين بينهم تلاتة شهور لو اتاخد من سن ٩ شهور ل٢٣ شهر. أو جرعة واحدة من بعد سن السنتين، ومنشطة عند الجامعة أو عند اللزوم.<br />
                     <strong>النوع الثالث:</strong> فده بيكون من سن سنتين وجرعة واحدة ومنشطة عند اللزوم.
                   </p>
                 </div>
@@ -139,30 +119,10 @@ export default function Meningitis() {
 
                 <div className="feature-item">
                   <p>
-                    <strong>3. Quadrivalent Conjugate Meningitis:</strong> Which covers all four serogroups ACWY, and here the child won't need frequent boosters, meaning if vaccinated with conjugate, they won't need to take it with school vaccination at the beginning of each stage.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>This conjugate vaccine has three types available in Egypt:</strong>
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>Type 1:</strong> Given from 6 weeks of age and above, with doses as follows: from 6 weeks to 6 months: two doses 2 months apart, with a booster in the second year of life. From 6 months to 1 year: one dose, with a booster in the second year of life. After 1 year: one dose, with a booster when needed.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
-                    <strong>Type 2:</strong> Given from 9 months to 55 years old, with doses as follows: two doses 3 months apart if given from 9 months to 23 months. Or one dose from 2 years of age, with a booster at university or when needed.
-                  </p>
-                </div>
-
-                <div className="feature-item">
-                  <p>
+                    <strong>3. Quadrivalent Conjugate Meningitis:</strong> Which covers all four serogroups ACWY, and here the child won't need frequent boosters, meaning if vaccinated with conjugate, they won't need to take it with school vaccination at the beginning of each stage.<br />
+                    <strong>This conjugate vaccine has three types available in Egypt:</strong><br />
+                    <strong>Type 1:</strong> Given from 6 weeks of age and above, with doses as follows: from 6 weeks to 6 months: two doses 2 months apart, with a booster in the second year of life. From 6 months to 1 year: one dose, with a booster in the second year of life. After 1 year: one dose, with a booster when needed.<br />
+                    <strong>Type 2:</strong> Given from 9 months to 55 years old, with doses as follows: two doses 3 months apart if given from 9 months to 23 months. Or one dose from 2 years of age, with a booster at university or when needed.<br />
                     <strong>Type 3:</strong> This is given from 2 years of age with one dose and a booster when needed.
                   </p>
                 </div>

@@ -75,7 +75,7 @@ export default function HCPHIB() {
                 CDC recommends Hib vaccination for all children younger than 5 years old. Older children and adults usually do not need a Hib vaccine. Hib vaccination is recommended for certain unvaccinated people with specific medical conditions and for people who receive a bone marrow transplant.
               </p>
 
-              <h3 style={{fontSize: '1.3rem', fontWeight: 700, marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', alignSelf: 'center', width: '100%'}}>Egypt Data: Hib Pneumonia in Children under Five</h3>
+              <h3 style={{fontSize: '1.8rem', fontWeight: 700, marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', alignSelf: 'center', width: '100%'}}>Egypt Data: Hib Pneumonia in Children under Five</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 Paper published: 2012 | Data collected: 2009 | Location: Ain Shams University Children's Hospital, Cairo. Sample: 100 children under 5 years hospitalized with pneumonia. Hib was detected in 31% of cases using real-time PCR, compared with 12% by blood culture. PCR was more sensitive and accurate than culture. Most effective antibiotic reported: Ceftriaxone. Hib was a major cause of pneumonia before vaccine introduction.
               </p>
@@ -112,7 +112,7 @@ export default function HCPHIB() {
 
               <div style={{width: '100%', marginTop: '2rem'}}>
                 <h3 style={{fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem', color: '#40606D', textAlign: 'center'}}>
-                  Hibrix (Hib) – Product Information
+                  Hiberix (Hib) – Product Information
                 </h3>
                 <iframe 
                   src="/Hibrix.pdf" 

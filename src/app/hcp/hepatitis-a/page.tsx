@@ -94,7 +94,7 @@ export default function HCPHepatitisA() {
                 People with chronic liver disease are not at increased risk for acquiring HAV infection. However, they are at an increased risk for life-threatening, fulminant (severe and sudden) hepatitis if they become infected with hepatitis A. People considered to have chronic liver disease include those with hepatitis B or C infection, cirrhosis, fatty liver disease, alcoholic liver disease, and autoimmune hepatitis.
               </p>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: '600', color: '#40606D', marginTop: '2rem', marginBottom: '1rem', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: '600', color: '#40606D', marginTop: '2rem', marginBottom: '1rem', width: '100%', alignSelf: 'center'}}>
                 Seroprevalence of Hepatitis A Virus Antibodies Among Egyptian Children
               </h3>
               
@@ -160,7 +160,7 @@ export default function HCPHepatitisA() {
               </p>
               <div style={{width: '100%', display: 'flex', justifyContent: 'center', marginTop: '1rem', marginBottom: '1.5rem'}}>
                 <a
-                  href="/faq/hepatitis a"
+                  href="/faq/hepatitis-a"
                   style={{
                     display: 'block',
                     width: '100%',

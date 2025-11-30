@@ -189,7 +189,7 @@ export default function NonHCP() {
                 <span className="button-text-en">What's New</span>
               </a>
               
-              <a href="/faq" className="section-button">
+              <a href="/non-hcp/common-questions" className="section-button">
                 <span className="button-emoji">❓</span>
                 <span className="button-text">أسئلة شائعة</span>
                 <span className="button-text-en">FAQ</span>

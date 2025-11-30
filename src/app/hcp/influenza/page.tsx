@@ -81,15 +81,15 @@ export default function HCPInfluenza() {
                 Medical Conditions That Increase Risk: Chronic pulmonary diseases (including asthma), Cardiovascular diseases (excluding isolated hypertension), Renal, hepatic, neurologic, hematologic, or metabolic disorders (including diabetes mellitus), Immunocompromising conditions (due to any cause, such as medications or HIV infection), Extreme obesity (BMI of 40 or higher in adults), Chronic use of aspirin- or salicylate-containing medications in children through age 18 (due to risk of Reye syndrome).
               </p>
               
-              <h3 style={{fontSize: '1.3rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', alignSelf: 'center', width: '100%'}}>Seasonal Influenza in Egypt - Community-Based Study (2017–2020)</h3>
+              <h3 style={{fontSize: '1.8rem', fontWeight: '700', marginTop: '1.5rem', marginBottom: '0.5rem', color: '#40606D', textAlign: 'center', alignSelf: 'center', width: '100%'}}>Seasonal Influenza in Egypt - Community-Based Study (2017–2020)</h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 A large community-based study conducted in five rural villages in northern Egypt followed over 2,300 individuals across three years (2017–2020) to better understand the burden of seasonal influenza.
               </p>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                Key Findings: Infection rates varied each year, ranging from 4% to 28%. Antibodies against influenza A viruses (H1N1 and H3N2) were common, even though most participants had never received the flu vaccine. 42% showed immunity to H1N1, 65% had antibodies to H3N2. These results highlight the natural spread of flu viruses in rural Egyptian communities and the under-recognized burden of seasonal influenza.
+                <strong>Key Findings:</strong> Infection rates varied each year, ranging from 4% to 28%. Antibodies against influenza A viruses (H1N1 and H3N2) were common, even though most participants had never received the flu vaccine. 42% showed immunity to H1N1, 65% had antibodies to H3N2. These results highlight the natural spread of flu viruses in rural Egyptian communities and the under-recognized burden of seasonal influenza.
               </p>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                Why it matters: This study shows that seasonal influenza is widespread in Egypt, even without vaccination. It supports the importance of introducing or strengthening flu vaccination programs, especially for vulnerable groups.
+                <strong>Why it matters:</strong> This study shows that seasonal influenza is widespread in Egypt, even without vaccination. It supports the importance of introducing or strengthening flu vaccination programs, especially for vulnerable groups.
               </p>
               
               <p className="about-lang-intro" style={{fontSize: '0.9rem', fontStyle: 'italic', marginTop: '1.5rem'}}>

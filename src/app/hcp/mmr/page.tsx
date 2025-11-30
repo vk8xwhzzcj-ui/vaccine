@@ -148,7 +148,7 @@ export default function HCPMMR() {
                 <li>Widespread vaccination has drastically reduced incidence and outbreaks.</li>
               </ul>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', direction: 'ltr', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', direction: 'ltr', width: '100%', alignSelf: 'center'}}>
                 Inclusion of MMR Vaccine in Egypt's National Immunization Schedule
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
@@ -170,9 +170,7 @@ export default function HCPMMR() {
                 Role of the Ministry of Health and Key Official Statements
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                Deputy PM and Minister of Health Khaled Abdel Ghaffar highlighted the role of vaccination, surveillance, and awareness in achieving elimination, aligning with Egypt's Vision 2030 and the UN SDGs. WHO experts praised Egypt's rapid response and strong programme; the Commission unanimously endorsed Egypt's measles/rubella‑free status following field evaluations across governorates.
-              </p>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
+                Deputy PM and Minister of Health Khaled Abdel Ghaffar highlighted the role of vaccination, surveillance, and awareness in achieving elimination, aligning with Egypt's Vision 2030 and the UN SDGs. WHO experts praised Egypt's rapid response and strong programme; the Commission unanimously endorsed Egypt's measles/rubella‑free status following field evaluations across governorates.<br />
                 Amr Qandil, Deputy Health Minister, noted the evaluations confirmed the strength of national systems in maintaining elimination through strict preventive measures. Since 1984, the expanded immunisation programme has substantially reduced child mortality and eradicated diseases such as polio, malaria, and hepatitis B among children under five.
               </p>
 

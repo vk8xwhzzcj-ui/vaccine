@@ -38,67 +38,67 @@ export default function AdultVaccines() {
             <h2 className="buttons-title english">Available Adult Vaccines</h2>
             
             <div className="vaccination-buttons-grid">
-              <a href="/hepatitis-a" className="vaccination-button">
+              <a href="/hepatitis-a" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">كبدي (أ)</span>
                 <span className="button-text-en">Hepatitis A</span>
               </a>
               
-              <a href="/hepatitis-b" className="vaccination-button">
+              <a href="/hepatitis-b" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">كبدي (ب)</span>
                 <span className="button-text-en">Hepatitis B</span>
               </a>
               
-              <a href="/influenza" className="vaccination-button">
+              <a href="/influenza" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">الإنفلونزا الفيروسية</span>
                 <span className="button-text-en">Viral Influenza</span>
               </a>
               
-              <a href="/hepatitis-a-b" className="vaccination-button">
+              <a href="/hepatitis-a-b" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">كبدي (أ+ب)</span>
                 <span className="button-text-en">Hepatitis A+B</span>
               </a>
               
-              <a href="/chickenpox" className="vaccination-button">
+              <a href="/chickenpox" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">الجديري المائي</span>
                 <span className="button-text-en">Chickenpox</span>
               </a>
               
-              <a href="/pcv" className="vaccination-button">
+              <a href="/pcv" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">المكورات الرئوية</span>
                 <span className="button-text-en">PCV</span>
               </a>
               
-              <a href="/herpes-zoster" className="vaccination-button">
+              <a href="/herpes-zoster" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">الحزام الناري</span>
                 <span className="button-text-en">Herpes Zoster</span>
               </a>
               
-              <a href="/meningitis" className="vaccination-button">
+              <a href="/meningitis" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">التهاب سحائي (حمى شوكية)</span>
                 <span className="button-text-en">Meningitis</span>
               </a>
               
-              <a href="/hpv" className="vaccination-button">
+              <a href="/hpv" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">فيروس الورم الحليمي</span>
                 <span className="button-text-en">HPV</span>
               </a>
               
-              <a href="/tetanus" className="vaccination-button">
+              <a href="/tetanus" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">التيتانوس</span>
                 <span className="button-text-en">Tetanus</span>
               </a>
               
-              <a href="/ppsv" className="vaccination-button">
+              <a href="/ppsv" className="vaccination-button" style={{minHeight: '220px', padding: '2.25rem 1.5rem'}}>
                 <span className="button-emoji">💉</span>
                 <span className="button-text">التهاب رئوي متعدد السكريات</span>
                 <span className="button-text-en">PPSV</span>

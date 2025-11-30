@@ -42,7 +42,7 @@ export default function HepatitisAB() {
               
               <div className="about-lang-intro">
                 <p>
-                  تطعيم مشترك للوقاية من التهاب الكبد الوبائي أ والتهاب الكبد الوبائي ب في جرعة واحدة، مما يوفر حماية شاملة ضد كلا النوعين من التهاب الكبد.
+                  تطعيم مشترك للوقاية من التهاب الكبد الوبائي أ والتهاب الكبد الوبائي ب في حقنة واحدة، مما يوفر حماية شاملة ضد كلا النوعين من التهاب الكبد.
                 </p>
               </div>
               <div className="about-features">
@@ -77,7 +77,7 @@ export default function HepatitisAB() {
               <h2 className="about-lang-title">Combined Hepatitis A+B Vaccine</h2>
               <div className="about-lang-intro">
                 <p>
-                  A combined vaccine for the prevention of hepatitis A and hepatitis B in a single dose, providing comprehensive protection against both types of hepatitis.
+                  A combined vaccine for the prevention of hepatitis A and hepatitis B in a single injection, providing comprehensive protection against both types of hepatitis.
                 </p>
               </div>
               <div className="about-features">

@@ -77,7 +77,7 @@ export default function HCPHepatitisB() {
                 <br/><strong>HBV-DNA</strong>: Viral load; reflects replication and infectivity; used to assess and monitor chronic HBV treatment.
               </p>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '2rem', marginBottom: '1rem', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: 600, color: '#40606D', marginTop: '2rem', marginBottom: '1rem', width: '100%', alignSelf: 'center'}}>
                 Egypt: Hepatitis B Control Status
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>

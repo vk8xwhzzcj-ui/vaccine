@@ -89,7 +89,7 @@ export default function HCPHPV() {
                 <li>After a positive HPV test, clinicians assess the cervix for changes/precancers and treat to prevent progression.</li>
               </ul>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', width: '100%', alignSelf: 'center'}}>
                 HPV and Cervical Cancer in Egypt
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>

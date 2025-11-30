@@ -66,23 +66,21 @@ export default function HCPMeningococcal() {
                 <li><strong>Other serogroups</strong>: X and D are less common, though may be regionally significant.</li>
               </ul>
 
-              <h3 style={{textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', width: '100%', alignSelf: 'center'}}>
+              <h3 style={{textAlign: 'center', fontSize: '1.8rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem', width: '100%', alignSelf: 'center'}}>
                 Epidemiology, Surveillance, and Vaccination Strategies in Egypt
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
                 Meningococcal meningitis has long been endemic in Egypt. Large outbreaks occurred in the 1970s and late 1980s, prompting the Egyptian Ministry of Health and Population (MOHP) to implement a national, school-based vaccination program in 1992 utilizing MenAC polysaccharide vaccines.
               </p>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                Surveillance efforts, initiated in 1998, have provided insight into trends, serogroup prevalence, and outcomes. Key findings include:
+                Surveillance efforts, initiated in 1998, have provided insight into trends, serogroup prevalence, and outcomes. Key findings include:<br />
+                <strong>Incidence in 2017</strong>: Estimated at 13.68 cases per 100,000 population; death rate 0.08 per 100,000.<br />
+                <strong>Most common pathogen</strong>: N. meningitidis led confirmed bacterial meningitis (28.9% of cases, 1997–2006), followed by S. pneumoniae and H. influenzae.<br />
+                <strong>CFR</strong>: Ranged from 13.4% (Mobarak) to 23% (Youssef in children under 6).<br />
+                <strong>Age distribution</strong>: Highest burden among young children; average age in one study was 1.5 years.<br />
+                <strong>Seasonality</strong>: Peaks in colder seasons, especially late autumn and winter.<br />
+                <strong>Decline in N. meningitidis</strong>: Share of bacterial meningitis due to N. meningitidis fell from up to 72.5% (1988–1995) to 18.9%–38.2% (1997–2006).
               </p>
-              <ul className="about-lang-intro" style={{paddingLeft: '1.2rem', direction: 'ltr', textAlign: 'left'}}>
-                <li><strong>Incidence in 2017</strong>: Estimated at 13.68 cases per 100,000 population; death rate 0.08 per 100,000.</li>
-                <li><strong>Most common pathogen</strong>: N. meningitidis led confirmed bacterial meningitis (28.9% of cases, 1997–2006), followed by S. pneumoniae and H. influenzae.</li>
-                <li><strong>CFR</strong>: Ranged from 13.4% (Mobarak) to 23% (Youssef in children under 6).</li>
-                <li><strong>Age distribution</strong>: Highest burden among young children; average age in one study was 1.5 years.</li>
-                <li><strong>Seasonality</strong>: Peaks in colder seasons, especially late autumn and winter.</li>
-                <li><strong>Decline in N. meningitidis</strong>: Share of bacterial meningitis due to N. meningitidis fell from up to 72.5% (1988–1995) to 18.9%–38.2% (1997–2006).</li>
-              </ul>
 
               <h3 style={{textAlign: 'left', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem'}}>
                 Serogroup Distribution and Evolution

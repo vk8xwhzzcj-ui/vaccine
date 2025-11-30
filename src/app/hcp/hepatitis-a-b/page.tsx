@@ -56,38 +56,26 @@ export default function HCPHepatitisAB() {
                 Accelerated (Alternative) Twinrix Schedule for Rapid Protection
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                For rapid protection (e.g., imminent travel), an accelerated 4‑dose schedule may be used:
+                For rapid protection (e.g., imminent travel), an accelerated 4‑dose schedule may be used:<br />
+                First dose: <strong>Day 0</strong><br />
+                Second dose: <strong>Day 7</strong><br />
+                Third dose: <strong>Day 21–30</strong><br />
+                Fourth (booster) dose: <strong>≥12 months</strong> after the first dose<br />
+                This regimen provides earlier protection when the routine schedule cannot be completed before exposure.
               </p>
-              <ol className="about-lang-intro" style={{paddingLeft: '1.2rem', direction: 'ltr', textAlign: 'left'}}>
-                <li>First dose: <strong>Day 0</strong></li>
-                <li>Second dose: <strong>Day 7</strong></li>
-                <li>Third dose: <strong>Day 21–30</strong></li>
-                <li>Fourth (booster) dose: <strong>≥12 months</strong> after the first dose</li>
-              </ol>
-              <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>This regimen provides earlier protection when the routine schedule cannot be completed before exposure.</p>
 
               <h3 style={{textAlign: 'left', fontSize: '1.3rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem'}}>
                 Completing the Series with Single‑Antigen Vaccines
               </h3>
               <p className="about-lang-intro" style={{direction: 'ltr', textAlign: 'left'}}>
-                If Twinrix is started but completion with single‑antigen vaccines is needed:
+                If Twinrix is started but completion with single‑antigen vaccines is needed:<br />
+                If <strong>1 dose</strong> of Twinrix was given:<br />
+                Complete with <strong>2 adult doses</strong> of Hepatitis A (HepA)<br />
+                Complete with <strong>2 adult doses</strong> of Hepatitis B (HepB)<br />
+                If <strong>2 doses</strong> of Twinrix were given:<br />
+                Complete with <strong>1 adult dose</strong> of HepA<br />
+                Complete with <strong>1 adult dose</strong> of HepB
               </p>
-              <ul className="about-lang-intro" style={{paddingLeft: '1.2rem', direction: 'ltr', textAlign: 'left'}}>
-                <li>
-                  If <strong>1 dose</strong> of Twinrix was given:
-                  <ul style={{paddingLeft: '1.2rem', marginTop: '0.25rem', direction: 'ltr', textAlign: 'left'}}>
-                    <li>Complete with <strong>2 adult doses</strong> of Hepatitis A (HepA)</li>
-                    <li>Complete with <strong>2 adult doses</strong> of Hepatitis B (HepB)</li>
-                  </ul>
-                </li>
-                <li style={{marginTop: '0.5rem'}}>
-                  If <strong>2 doses</strong> of Twinrix were given:
-                  <ul style={{paddingLeft: '1.2rem', marginTop: '0.25rem', direction: 'ltr', textAlign: 'left'}}>
-                    <li>Complete with <strong>1 adult dose</strong> of HepA</li>
-                    <li>Complete with <strong>1 adult dose</strong> of HepB</li>
-                  </ul>
-                </li>
-              </ul>
               <h4 style={{textAlign: 'left', fontSize: '1.1rem', fontWeight: 600, color: '#40606D', marginTop: '1.5rem', marginBottom: '0.5rem'}}>
                 Key principles:
               </h4>

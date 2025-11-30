@@ -62,6 +62,7 @@ export default function HCPFAQ() {
                 {[
                   {label:'Hepatitis A', href:'/faq/hepatitis-a'},
                   {label:'Hepatitis B', href:'/faq/hepatitis-b'},
+                  {label:'(HepA+HepB)', href:'/faq/hepa-hepb'},
                   {label:'Hib', href:'/faq/hib'},
                   {label:'HPV', href:'/faq/hpv'},
                   {label:'Influenza', href:'/faq/influenza'},
@@ -75,12 +76,11 @@ export default function HCPFAQ() {
                   {label:'Varicella', href:'/faq/varicella'},
                   {label:'Herpes zoster', href:'/faq/zoster'},
                   {label:'Scheduling', href:'/faq/scheduling'},
-                  {label:'(HepA+HepB)', href:'/faq/hepa-hepb'},
                   {label:'Administering Vaccines', href:'/faq/administering-vaccines'},
                   {label:'Contraindication & Precautions', href:'/faq/contraindications-precautions'},
                 ].map((btn, i) => (
                   <a key={btn.href} href={btn.href} style={{
-                    padding:'1.1rem',
+                    padding:'2rem 1.5rem',
                     background: i % 2 === 0 ? '#40606D' : 'rgba(255,255,255,0.6)',
                     color: i % 2 === 0 ? '#fff' : '#333',
                     border: i % 2 === 0 ? 'none' : '2px solid rgba(139,115,85,0.2)',
@@ -88,8 +88,8 @@ export default function HCPFAQ() {
                     textAlign:'center',
                     textDecoration:'none',
                     fontWeight:700,
-                    fontSize:'1rem',
-                    display:'flex', alignItems:'center', justifyContent:'center', minHeight:'64px'
+                    fontSize:'1.4rem',
+                    display:'flex', alignItems:'center', justifyContent:'center', minHeight:'120px'
                   }}>{btn.label}</a>
                 ))}
               </div>
